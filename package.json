@@ -1,0 +1,47 @@
+{
+  "name": "skillhub-batch-uploader",
+  "version": "1.0.0",
+  "description": "Batch upload skills to SkillHub",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "skillhub-uploader": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "test": "jest"
+  },
+  "keywords": [
+    "skillhub",
+    "convex",
+    "batch-upload",
+    "skills",
+    "cli"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/skillhub-batch-uploader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/skillhub-batch-uploader/issues"
+  },
+  "homepage": "https://github.com/yourusername/skillhub-batch-uploader#readme",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
